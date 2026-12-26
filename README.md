@@ -1,3 +1,4 @@
+```html
 <h1 align="center">Hi 👋, I'm Nishkarsh Varshney</h1>
 
 <h3 align="center">Software Developer | Backend Engineering | Full-Stack Development | AI/ML</h3>
@@ -28,11 +29,46 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| [Minimal LLM Gateway](https://github.com/Nishkarshhhhh/Minimal-LLM-Gateway) | A gateway for interacting with LLM providers, featuring API management and backend infrastructure. | Node.js, TypeScript, Express, PostgreSQL, Redis |
-| Fake News Detection | Machine learning project for classifying news articles using Logistic Regression. | Python, Scikit-learn, NLP |
-| Distributed Job Scheduler | A distributed job scheduling system with asynchronous processing and queue management. | TypeScript, Node.js, BullMQ, Redis, PostgreSQL, Docker |
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">Minimal LLM Gateway</h3>
+      <p align="center">
+        Backend infrastructure for interacting with LLM providers.
+      </p>
+      <p align="center">
+        <a href="https://github.com/Nishkarshhhhh/Minimal-LLM-Gateway">
+          <strong>View Project →</strong>
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=nodejs,ts,express,postgres,redis" />
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">Distributed Job Scheduler</h3>
+      <p align="center">
+        Distributed job scheduling with asynchronous processing and queue management.
+      </p>
+      <p align="center">
+        <strong>TypeScript | Node.js | BullMQ | Redis | PostgreSQL | Docker</strong>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3 align="center">Fake News Detection</h3>
+      <p align="center">
+        Machine learning-based news classification using Logistic Regression and NLP.
+        Achieved approximately 98.6% accuracy.
+      </p>
+      <p align="center">
+        <img src="https://skillicons.dev/icons?i=python" />
+        &nbsp; Scikit-learn &nbsp; | &nbsp; NLP &nbsp; | &nbsp; Machine Learning
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -65,7 +101,7 @@
 **Tools & Other Technologies**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,sklearn" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma" />
 </p>
 
 ---
@@ -73,12 +109,31 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nishkarshhhhh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishkarshhhhh&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nishkarshhhhh&theme=tokyonight"
+    alt="GitHub Profile Summary"
+    width="95%"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nishkarshhhhh&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nishkarshhhhh&theme=tokyonight"
+    height="170"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Nishkarshhhhh&theme=tokyonight"
+    height="170"
+    alt="Most Commit Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Nishkarshhhhh&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
@@ -106,5 +161,6 @@
 ---
 
 <p align="center">
-  <i>Always learning. Always building. Always improving.</i>
+  <i>Always learning. Always building. Always improving. 🚀</i>
 </p>
+```
