@@ -137,6 +137,23 @@
 
 ---
 
+### 🐍 Watch My Contributions Get Eaten!
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake-dark.svg">
+
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake.svg">
+
+    <img alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake.svg"
+      width="100%">
+  </picture>
+</p>
+---
+
 ### 🤝 Connect With Me
 
 <p align="center">
