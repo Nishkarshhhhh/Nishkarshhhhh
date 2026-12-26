@@ -1,4 +1,3 @@
-```html
 <h1 align="center">Hi 👋, I'm Nishkarsh Varshney</h1>
 
 <h3 align="center">Software Developer | Backend Engineering | Full-Stack Development | AI/ML</h3>
