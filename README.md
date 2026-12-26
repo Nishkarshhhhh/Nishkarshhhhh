@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Nishkarsh Varshney</h1>
 
-<h3 align="center">Software Developer | Backend Engineering | Full-Stack Development | AI/ML</h3>
+<h3 align="center">
+  Software Developer | Backend Engineering | Full-Stack Development | AI/ML
+</h3>
 
 <p align="center">
   <a href="https://github.com/Nishkarshhhhh">
@@ -30,41 +32,46 @@
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">Minimal LLM Gateway</h3>
-      <p align="center">
-        Backend infrastructure for interacting with LLM providers.
+    <td width="50%" align="center">
+      <h3>Minimal LLM Gateway</h3>
+      <p>
+        Backend infrastructure for interacting with LLM providers,
+        featuring API management and scalable backend architecture.
       </p>
-      <p align="center">
-        <a href="https://github.com/Nishkarshhhhh/Minimal-LLM-Gateway">
-          <strong>View Project →</strong>
-        </a>
-      </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=nodejs,ts,express,postgres,redis" />
-      </p>
+      <a href="https://github.com/Nishkarshhhhh/Minimal-LLM-Gateway">
+        <strong>View Project →</strong>
+      </a>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,ts,express,postgres,redis" />
     </td>
-    <td width="50%">
-      <h3 align="center">Distributed Job Scheduler</h3>
-      <p align="center">
-        Distributed job scheduling with asynchronous processing and queue management.
+
+    <td width="50%" align="center">
+      <h3>Distributed Job Scheduler</h3>
+      <p>
+        A distributed job scheduling system featuring asynchronous
+        processing, queue management and scalable backend infrastructure.
       </p>
-      <p align="center">
-        <strong>TypeScript | Node.js | BullMQ | Redis | PostgreSQL | Docker</strong>
-      </p>
+      <a href="https://github.com/Nishkarshhhhh/distributed-job-scheduler">
+        <strong>View Project →</strong>
+      </a>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=ts,nodejs,redis,postgres,docker" />
+      <br/><br/>
+      <strong>BullMQ</strong>
     </td>
   </tr>
+
   <tr>
-    <td colspan="2">
-      <h3 align="center">Fake News Detection</h3>
-      <p align="center">
-        Machine learning-based news classification using Logistic Regression and NLP.
-        Achieved approximately 98.6% accuracy.
+    <td colspan="2" align="center">
+      <h3>Fake News Detection</h3>
+      <p>
+        Developed a machine learning-based fake news classification system
+        using Logistic Regression and NLP, achieving approximately
+        <strong>98.6% accuracy</strong> on a dataset of 44,898 labelled articles.
       </p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=python" />
-        &nbsp; Scikit-learn &nbsp; | &nbsp; NLP &nbsp; | &nbsp; Machine Learning
-      </p>
+      <img src="https://skillicons.dev/icons?i=python" />
+      <br/><br/>
+      Scikit-learn &nbsp; | &nbsp; NLP &nbsp; | &nbsp; Machine Learning
     </td>
   </tr>
 </table>
@@ -141,17 +148,24 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake-dark.svg">
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake-dark.svg"
+    />
 
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake.svg"
+    />
 
-    <img alt="GitHub Contribution Snake Animation"
+    <img
+      alt="GitHub Contribution Snake Animation"
       src="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake.svg"
-      width="100%">
+      width="100%"
+    />
   </picture>
 </p>
+
 ---
 
 ### 🤝 Connect With Me
@@ -160,9 +174,11 @@
   <a href="https://www.linkedin.com/in/nishkarshvarshney18/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
+
   <a href="https://github.com/Nishkarshhhhh" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
+
   <a href="mailto:nishkarsh.2.v@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
@@ -179,4 +195,3 @@
 <p align="center">
   <i>Always learning. Always building. Always improving. 🚀</i>
 </p>
-```
