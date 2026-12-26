@@ -45,7 +45,7 @@
       <img src="https://skillicons.dev/icons?i=nodejs,ts,express,postgres,redis" />
     </td>
 
-    <td width="50%" align="center">
+  <td width="50%" align="center">
       <h3>Distributed Job Scheduler</h3>
       <p>
         A distributed job scheduling system featuring asynchronous
@@ -153,12 +153,12 @@
       srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake-dark.svg"
     />
 
-    <source
+  <source
       media="(prefers-color-scheme: light)"
       srcset="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake.svg"
     />
 
-    <img
+  <img
       alt="GitHub Contribution Snake Animation"
       src="https://raw.githubusercontent.com/Nishkarshhhhh/Nishkarshhhhh/output/github-snake.svg"
       width="100%"
